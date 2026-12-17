@@ -1,0 +1,9 @@
+{
+  "extends": "@opencode/plugin/gui-experimental/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  }
+}

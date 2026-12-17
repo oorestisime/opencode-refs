@@ -1,0 +1,10 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "refs"
+name = "Session references"
+version = "0.1.0"
+contract = "1.21"
+description = "Find a session by a PR, Linear ticket, Sentry issue or other reference it mentions"
+# No `entry`: it defaults to init.js, and the host falls back to init.tsx when init.js is absent. (The schema only
+# allows a `.js` entry, so naming init.tsx here would fail editor validation.)
+# Server.RpcAsync (the search RPC) needs server-write. Nothing else here is privileged.
+capabilities = ["server-write"]
